@@ -34,10 +34,18 @@
 
 *12.Multi-scale Template Matching*  [Tutorial](https://www.pyimagesearch.com/2015/01/26/multi-scale-template-matching-using-python-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTU3MjIwNCIsInVybCI6Imh0dHA6Ly9weWltZy5jby94aDg2ND9fX3M9anpodjZwOWVocGR2bWhtemtnYWEifQ) | 
 
+*13.Image Difference*  [Tutorial](https://www.pyimagesearch.com/2017/06/19/image-difference-with-opencv-and-python/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTY1MTc2MiIsInVybCI6Imh0dHA6Ly9weWltZy5jby91bHVxZj9fX3M9aWNkdHRoa294Y2R5a2J4azVweHQifQ) | 
+
+*14.Measuring size of objects *  [Tutorial](https://www.pyimagesearch.com/2016/03/28/measuring-size-of-objects-in-an-image-with-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTY1MTc1OCIsInVybCI6Imh0dHA6Ly9weWltZy5jby9wZTZpcT9fX3M9aWNkdHRoa294Y2R5a2J4azVweHQifQ) | 
+
+*15.Detecting cats*  [Tutorial](https://www.pyimagesearch.com/2016/06/20/detecting-cats-in-images-with-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTY1MTc2NSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9pNTU5dD9fX3M9aWNkdHRoa294Y2R5a2J4azVweHQifQ) | 
+
 ## _**Ứng dụng Nâng cao**_
 
 *1.Face detection*  [Tutorial](https://www.pyimagesearch.com/2018/02/26/face-detection-with-opencv-and-deep-learning/)  |  [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM3NjAyODgxNyIsInVybCI6Imh0dHA6Ly9weWltZy5jby8xeXlldD9fX3M9dDhoanFvc2pnejdiN21ubnNueHoifQ)
 
-*2.Face recognition 1*  [Tutorial](https://www.pyimagesearch.com/2018/06/18/face-recognition-with-opencv-python-and-deep-learning/)  |  [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM4ODc5MzE2NCIsInVybCI6Imh0dHA6Ly9weWltZy5jby92Z2dqbz9fX3M9ajJhYm5peTdrdHN3NnN5Mm1ka3YifQ)
+*2.Face Alignment*  [Tutorial](https://www.pyimagesearch.com/2017/05/22/face-alignment-with-opencv-and-python/)  |  [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTY1MTc3MSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9lZnlxZT9fX3M9aWNkdHRoa294Y2R5a2J4azVweHQifQ)
 
-*3.Face recognition 2*  [Tutorial](https://www.pyimagesearch.com/2018/09/24/opencv-face-recognition/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM4ODc4ODU3MiIsInVybCI6Imh0dHA6Ly9weWltZy5jby9pOGx5dz9fX3M9ajJhYm5peTdrdHN3NnN5Mm1ka3YifQ)
+*3.Face recognition 1*  [Tutorial](https://www.pyimagesearch.com/2018/06/18/face-recognition-with-opencv-python-and-deep-learning/)  |  [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM4ODc5MzE2NCIsInVybCI6Imh0dHA6Ly9weWltZy5jby92Z2dqbz9fX3M9ajJhYm5peTdrdHN3NnN5Mm1ka3YifQ)
+
+*4.Face recognition 2*  [Tutorial](https://www.pyimagesearch.com/2018/09/24/opencv-face-recognition/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM4ODc4ODU3MiIsInVybCI6Imh0dHA6Ly9weWltZy5jby9pOGx5dz9fX3M9ajJhYm5peTdrdHN3NnN5Mm1ka3YifQ)
