@@ -4,7 +4,7 @@
 ## _**Cài đặt**_
 + OpenCV vs Python 3.6 Ubuntu: [Tutorial](https://www.pyimagesearch.com/2018/05/28/ubuntu-18-04-how-to-install-opencv/#)
 
-## _**Kiến thứ căn bản**_
+## _**Kiến thức căn bản**_
 
 *1.Learn OpenCV 1*  [Tutorial](https://www.pyimagesearch.com/2018/07/19/opencv-tutorial-a-guide-to-learn-opencv/) | [Source]()
 
