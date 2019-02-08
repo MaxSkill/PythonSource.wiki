@@ -20,6 +20,12 @@
 
 *5.Find distance from camera*  [Tutorial](https://www.pyimagesearch.com/2015/01/19/find-distance-camera-objectmarker-using-python-opencv/#) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MDk1ODU1MyIsInVybCI6Imh0dHA6Ly9weWltZy5jby9rMDdubD9fX3M9Y2VpeHRrcmo3am9jY2UyZ3ZxcGkifQ) | 
 
+*6.OpenCV shape detection*  [Tutorial](https://www.pyimagesearch.com/2016/02/08/opencv-shape-detection/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTQwNjYzMyIsInVybCI6Imh0dHA6Ly9weWltZy5jby9xOHZkeT9fX3M9c3kxc2ZjYm1xb3Jha2FzY2NwdHMifQ) | 
+
+*7.OpenCV panorama stitching*  [Tutorial](https://www.pyimagesearch.com/2016/01/11/opencv-panorama-stitching/) | [Source](hhttp://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTQ1MTE1OSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9ld2hwaz9fX3M9c3kxc2ZjYm1xb3Jha2FzY2NwdHMifQ) | 
+
+*8.Detecting machine-readable zones in passport *  [Tutorial](https://www.pyimagesearch.com/2016/01/11/opencv-panorama-stitching/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTQ1MTIxMyIsInVybCI6Imh0dHA6Ly9weWltZy5jby93bGEyaz9fX3M9c3kxc2ZjYm1xb3Jha2FzY2NwdHMifQ) | 
+
 ## _**Ứng dụng Nâng cao**_
 
 *1.Face detection*  [Tutorial](https://www.pyimagesearch.com/2018/02/26/face-detection-with-opencv-and-deep-learning/)  |  [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM3NjAyODgxNyIsInVybCI6Imh0dHA6Ly9weWltZy5jby8xeXlldD9fX3M9dDhoanFvc2pnejdiN21ubnNueHoifQ)
