@@ -18,6 +18,8 @@
 
 *4.OMR-Bubble sheet multiple choice scanner*  [Tutorial](https://www.pyimagesearch.com/2016/10/03/bubble-sheet-multiple-choice-scanner-and-test-grader-using-omr-python-and-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MDU0MzA4NSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9vZ3F3aD9fX3M9Y2VpeHRrcmo3am9jY2UyZ3ZxcGkifQ) | 
 
+*5.Find distance from camera*  [Tutorial](https://www.pyimagesearch.com/2015/01/19/find-distance-camera-objectmarker-using-python-opencv/#) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MDk1ODU1MyIsInVybCI6Imh0dHA6Ly9weWltZy5jby9rMDdubD9fX3M9Y2VpeHRrcmo3am9jY2UyZ3ZxcGkifQ) | 
+
 ## _**Ứng dụng Nâng cao**_
 
 *1.Face detection*  [Tutorial](https://www.pyimagesearch.com/2018/02/26/face-detection-with-opencv-and-deep-learning/)  |  [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM3NjAyODgxNyIsInVybCI6Imh0dHA6Ly9weWltZy5jby8xeXlldD9fX3M9dDhoanFvc2pnejdiN21ubnNueHoifQ)
