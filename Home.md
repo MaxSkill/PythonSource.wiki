@@ -16,6 +16,8 @@
 
 *3.Barcode and QR code scanner with ZBar*  [Tutorial](https://www.pyimagesearch.com/2018/05/21/an-opencv-barcode-and-qr-code-scanner-with-zbar/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM3NjgyNTQ2OSIsInVybCI6Imh0dHA6Ly9weWltZy5jby91czFmYT9fX3M9dDhoanFvc2pnejdiN21ubnNueHoifQ)
 
+*4.OMR-Bubble sheet multiple choice scanner*  [Tutorial](https://www.pyimagesearch.com/2016/10/03/bubble-sheet-multiple-choice-scanner-and-test-grader-using-omr-python-and-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MDU0MzA4NSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9vZ3F3aD9fX3M9Y2VpeHRrcmo3am9jY2UyZ3ZxcGkifQ) | 
+
 ## _**Ứng dụng Nâng cao**_
 
 *1.Face detection*  [Tutorial](https://www.pyimagesearch.com/2018/02/26/face-detection-with-opencv-and-deep-learning/)  |  [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM3NjAyODgxNyIsInVybCI6Imh0dHA6Ly9weWltZy5jby8xeXlldD9fX3M9dDhoanFvc2pnejdiN21ubnNueHoifQ)
