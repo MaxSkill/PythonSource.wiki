@@ -26,6 +26,14 @@
 
 *8.Detecting machine-readable zones in passport*  [Tutorial](https://www.pyimagesearch.com/2015/11/30/detecting-machine-readable-zones-in-passport-images/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTQ1MTIxMyIsInVybCI6Imh0dHA6Ly9weWltZy5jby93bGEyaz9fX3M9c3kxc2ZjYm1xb3Jha2FzY2NwdHMifQ) | 
 
+*9.Pedestrian Detection*  [Tutorial](https://www.pyimagesearch.com/2015/11/09/pedestrian-detection-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTU3MjI2MyIsInVybCI6Imh0dHA6Ly9weWltZy5jby9oZzJyeD9fX3M9anpodjZwOWVocGR2bWhtemtnYWEifQ) | 
+
+*10.Rotate images (correctly)*  [Tutorial](https://www.pyimagesearch.com/2017/01/02/rotate-images-correctly-with-opencv-and-python/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTU3MjI3NSIsInVybCI6Imh0dHA6Ly9weWltZy5jby8xNDVubz9fX3M9anpodjZwOWVocGR2bWhtemtnYWEifQ) | 
+
+*11.Capturing mouse click events*  [Tutorial](https://www.pyimagesearch.com/2015/03/09/capturing-mouse-click-events-with-python-and-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTU3MjI0MSIsInVybCI6Imh0dHA6Ly9weWltZy5jby80OG9hdz9fX3M9anpodjZwOWVocGR2bWhtemtnYWEifQ) | 
+
+*12.Multi-scale Template Matching*  [Tutorial](https://www.pyimagesearch.com/2015/01/26/multi-scale-template-matching-using-python-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTU3MjIwNCIsInVybCI6Imh0dHA6Ly9weWltZy5jby94aDg2ND9fX3M9anpodjZwOWVocGR2bWhtemtnYWEifQ) | 
+
 ## _**Ứng dụng Nâng cao**_
 
 *1.Face detection*  [Tutorial](https://www.pyimagesearch.com/2018/02/26/face-detection-with-opencv-and-deep-learning/)  |  [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM3NjAyODgxNyIsInVybCI6Imh0dHA6Ly9weWltZy5jby8xeXlldD9fX3M9dDhoanFvc2pnejdiN21ubnNueHoifQ)
