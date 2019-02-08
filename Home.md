@@ -16,6 +16,8 @@
 
 ## _**Ứng dụng Nâng cao**_
 
+*1.Face detection*  [Tutorial](https://www.pyimagesearch.com/2018/02/26/face-detection-with-opencv-and-deep-learning/)  |  [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM3NjAyODgxNyIsInVybCI6Imh0dHA6Ly9weWltZy5jby8xeXlldD9fX3M9dDhoanFvc2pnejdiN21ubnNueHoifQ)
+
 *1.Face recognition 1*  [Tutorial](https://www.pyimagesearch.com/2018/06/18/face-recognition-with-opencv-python-and-deep-learning/)  |  [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM4ODc5MzE2NCIsInVybCI6Imh0dHA6Ly9weWltZy5jby92Z2dqbz9fX3M9ajJhYm5peTdrdHN3NnN5Mm1ka3YifQ)
 
 *2.Face recognition 2*  [Tutorial](https://www.pyimagesearch.com/2018/09/24/opencv-face-recognition/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM4ODc4ODU3MiIsInVybCI6Imh0dHA6Ly9weWltZy5jby9pOGx5dz9fX3M9ajJhYm5peTdrdHN3NnN5Mm1ka3YifQ)
