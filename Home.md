@@ -36,7 +36,7 @@
 
 *13.Image Difference*  [Tutorial](https://www.pyimagesearch.com/2017/06/19/image-difference-with-opencv-and-python/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTY1MTc2MiIsInVybCI6Imh0dHA6Ly9weWltZy5jby91bHVxZj9fX3M9aWNkdHRoa294Y2R5a2J4azVweHQifQ) | 
 
-*14.Measuring size of objects *  [Tutorial](https://www.pyimagesearch.com/2016/03/28/measuring-size-of-objects-in-an-image-with-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTY1MTc1OCIsInVybCI6Imh0dHA6Ly9weWltZy5jby9wZTZpcT9fX3M9aWNkdHRoa294Y2R5a2J4azVweHQifQ) | 
+*14.Measuring size of objects*  [Tutorial](https://www.pyimagesearch.com/2016/03/28/measuring-size-of-objects-in-an-image-with-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTY1MTc1OCIsInVybCI6Imh0dHA6Ly9weWltZy5jby9wZTZpcT9fX3M9aWNkdHRoa294Y2R5a2J4azVweHQifQ) | 
 
 *15.Detecting cats*  [Tutorial](https://www.pyimagesearch.com/2016/06/20/detecting-cats-in-images-with-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTY1MTc2NSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9pNTU5dD9fX3M9aWNkdHRoa294Y2R5a2J4azVweHQifQ) | 
 
