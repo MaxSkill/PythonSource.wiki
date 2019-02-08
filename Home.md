@@ -6,46 +6,122 @@
 
 ## _**Kiến thức căn bản**_
 
-*1.Learn OpenCV 1*  [Tutorial](https://www.pyimagesearch.com/2018/07/19/opencv-tutorial-a-guide-to-learn-opencv/) | [Source]()
+*1.Learn OpenCV 1*[Tutorial](https://www.pyimagesearch.com/2018/07/19/opencv-tutorial-a-guide-to-learn-opencv/) | [Source]()
 
 ## _**Ứng dụng Căn bản**_
 
-   *1.Watershed OpenCV*  [Tutorial](https://www.pyimagesearch.com/2015/11/02/watershed-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM4OTE0MTEwNCIsInVybCI6Imh0dHA6Ly9weWltZy5jby9zNTdneD9fX3M9ajJhYm5peTdrdHN3NnN5Mm1ka3YifQ)
+   *1.Watershed OpenCV* 
 
-*2.Measuring distance between objects*  [Tutorial](https://www.pyimagesearch.com/2016/04/04/measuring-distance-between-objects-in-an-image-with-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM4OTMxNjY4NSIsInVybCI6Imh0dHA6Ly9weWltZy5jby8wbTdnaD9fX3M9ajJhYm5peTdrdHN3NnN5Mm1ka3YifQ) | 
+ ![1](https://www.pyimagesearch.com/wp-content/uploads/2015/10/watershed_output_coins_02.jpg)
 
-*3.Barcode and QR code scanner with ZBar*  [Tutorial](https://www.pyimagesearch.com/2018/05/21/an-opencv-barcode-and-qr-code-scanner-with-zbar/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM3NjgyNTQ2OSIsInVybCI6Imh0dHA6Ly9weWltZy5jby91czFmYT9fX3M9dDhoanFvc2pnejdiN21ubnNueHoifQ)
+ [Tutorial](https://www.pyimagesearch.com/2015/11/02/watershed-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM4OTE0MTEwNCIsInVybCI6Imh0dHA6Ly9weWltZy5jby9zNTdneD9fX3M9ajJhYm5peTdrdHN3NnN5Mm1ka3YifQ)
 
-*4.OMR-Bubble sheet multiple choice scanner*  [Tutorial](https://www.pyimagesearch.com/2016/10/03/bubble-sheet-multiple-choice-scanner-and-test-grader-using-omr-python-and-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MDU0MzA4NSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9vZ3F3aD9fX3M9Y2VpeHRrcmo3am9jY2UyZ3ZxcGkifQ) | 
+*2.Measuring distance between objects*  
 
-*5.Find distance from camera*  [Tutorial](https://www.pyimagesearch.com/2015/01/19/find-distance-camera-objectmarker-using-python-opencv/#) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MDk1ODU1MyIsInVybCI6Imh0dHA6Ly9weWltZy5jby9rMDdubD9fX3M9Y2VpeHRrcmo3am9jY2UyZ3ZxcGkifQ) | 
+![2](https://www.pyimagesearch.com/wp-content/uploads/2016/04/distance_between_objects_result_01.gif)
 
-*6.OpenCV shape detection*  [Tutorial](https://www.pyimagesearch.com/2016/02/08/opencv-shape-detection/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTQwNjYzMyIsInVybCI6Imh0dHA6Ly9weWltZy5jby9xOHZkeT9fX3M9c3kxc2ZjYm1xb3Jha2FzY2NwdHMifQ) | 
+[Tutorial](https://www.pyimagesearch.com/2016/04/04/measuring-distance-between-objects-in-an-image-with-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM4OTMxNjY4NSIsInVybCI6Imh0dHA6Ly9weWltZy5jby8wbTdnaD9fX3M9ajJhYm5peTdrdHN3NnN5Mm1ka3YifQ) | 
 
-*7.OpenCV panorama stitching*  [Tutorial](https://www.pyimagesearch.com/2016/01/11/opencv-panorama-stitching/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTQ1MTE1OSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9ld2hwaz9fX3M9c3kxc2ZjYm1xb3Jha2FzY2NwdHMifQ) | 
+*3.Barcode and QR code scanner with ZBar* 
 
-*8.Detecting machine-readable zones in passport*  [Tutorial](https://www.pyimagesearch.com/2015/11/30/detecting-machine-readable-zones-in-passport-images/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTQ1MTIxMyIsInVybCI6Imh0dHA6Ly9weWltZy5jby93bGEyaz9fX3M9c3kxc2ZjYm1xb3Jha2FzY2NwdHMifQ) | 
+![](https://www.pyimagesearch.com/wp-content/uploads/2018/05/barcode_scanneranimation.gif)
 
-*9.Pedestrian Detection*  [Tutorial](https://www.pyimagesearch.com/2015/11/09/pedestrian-detection-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTU3MjI2MyIsInVybCI6Imh0dHA6Ly9weWltZy5jby9oZzJyeD9fX3M9anpodjZwOWVocGR2bWhtemtnYWEifQ) | 
+ [Tutorial](https://www.pyimagesearch.com/2018/05/21/an-opencv-barcode-and-qr-code-scanner-with-zbar/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM3NjgyNTQ2OSIsInVybCI6Imh0dHA6Ly9weWltZy5jby91czFmYT9fX3M9dDhoanFvc2pnejdiN21ubnNueHoifQ)
 
-*10.Rotate images (correctly)*  [Tutorial](https://www.pyimagesearch.com/2017/01/02/rotate-images-correctly-with-opencv-and-python/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTU3MjI3NSIsInVybCI6Imh0dHA6Ly9weWltZy5jby8xNDVubz9fX3M9anpodjZwOWVocGR2bWhtemtnYWEifQ) | 
+*4.OMR-Bubble sheet multiple choice scanner* 
 
-*11.Capturing mouse click events*  [Tutorial](https://www.pyimagesearch.com/2015/03/09/capturing-mouse-click-events-with-python-and-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTU3MjI0MSIsInVybCI6Imh0dHA6Ly9weWltZy5jby80OG9hdz9fX3M9anpodjZwOWVocGR2bWhtemtnYWEifQ) | 
+![](https://www.pyimagesearch.com/wp-content/uploads/2016/10/omr_result_05.jpg)
 
-*12.Multi-scale Template Matching*  [Tutorial](https://www.pyimagesearch.com/2015/01/26/multi-scale-template-matching-using-python-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTU3MjIwNCIsInVybCI6Imh0dHA6Ly9weWltZy5jby94aDg2ND9fX3M9anpodjZwOWVocGR2bWhtemtnYWEifQ) | 
+ [Tutorial](https://www.pyimagesearch.com/2016/10/03/bubble-sheet-multiple-choice-scanner-and-test-grader-using-omr-python-and-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MDU0MzA4NSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9vZ3F3aD9fX3M9Y2VpeHRrcmo3am9jY2UyZ3ZxcGkifQ) | 
 
-*13.Image Difference*  [Tutorial](https://www.pyimagesearch.com/2017/06/19/image-difference-with-opencv-and-python/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTY1MTc2MiIsInVybCI6Imh0dHA6Ly9weWltZy5jby91bHVxZj9fX3M9aWNkdHRoa294Y2R5a2J4azVweHQifQ) | 
+*5.Find distance from camera*  
 
-*14.Measuring size of objects*  [Tutorial](https://www.pyimagesearch.com/2016/03/28/measuring-size-of-objects-in-an-image-with-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTY1MTc1OCIsInVybCI6Imh0dHA6Ly9weWltZy5jby9wZTZpcT9fX3M9aWNkdHRoa294Y2R5a2J4azVweHQifQ) | 
+![](https://www.pyimagesearch.com/wp-content/uploads/2014/12/distance_to_camera_animated.gif)
 
-*15.Detecting cats*  [Tutorial](https://www.pyimagesearch.com/2016/06/20/detecting-cats-in-images-with-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTY1MTc2NSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9pNTU5dD9fX3M9aWNkdHRoa294Y2R5a2J4azVweHQifQ) | 
+[Tutorial](https://www.pyimagesearch.com/2015/01/19/find-distance-camera-objectmarker-using-python-opencv/#) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MDk1ODU1MyIsInVybCI6Imh0dHA6Ly9weWltZy5jby9rMDdubD9fX3M9Y2VpeHRrcmo3am9jY2UyZ3ZxcGkifQ) | 
+
+*6.OpenCV shape detection* 
+
+![](https://www.pyimagesearch.com/wp-content/uploads/2016/01/shape_detection_results.gif)
+
+ [Tutorial](https://www.pyimagesearch.com/2016/02/08/opencv-shape-detection/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTQwNjYzMyIsInVybCI6Imh0dHA6Ly9weWltZy5jby9xOHZkeT9fX3M9c3kxc2ZjYm1xb3Jha2FzY2NwdHMifQ) | 
+
+*7.OpenCV panorama stitching* 
+
+![](https://www.pyimagesearch.com/wp-content/uploads/2016/01/bryce_result_02-1024x811.jpg)
+
+ [Tutorial](https://www.pyimagesearch.com/2016/01/11/opencv-panorama-stitching/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTQ1MTE1OSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9ld2hwaz9fX3M9c3kxc2ZjYm1xb3Jha2FzY2NwdHMifQ) | 
+
+*8.Detecting machine-readable zones in passport* 
+
+![](https://www.pyimagesearch.com/wp-content/uploads/2015/11/mrz_output_04.jpg)
+
+ [Tutorial](https://www.pyimagesearch.com/2015/11/30/detecting-machine-readable-zones-in-passport-images/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTQ1MTIxMyIsInVybCI6Imh0dHA6Ly9weWltZy5jby93bGEyaz9fX3M9c3kxc2ZjYm1xb3Jha2FzY2NwdHMifQ) | 
+
+*9.Pedestrian Detection* 
+
+![](https://www.pyimagesearch.com/wp-content/uploads/2015/11/pedestrian_detection_person_175.jpg)
+
+ [Tutorial](https://www.pyimagesearch.com/2015/11/09/pedestrian-detection-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTU3MjI2MyIsInVybCI6Imh0dHA6Ly9weWltZy5jby9oZzJyeD9fX3M9anpodjZwOWVocGR2bWhtemtnYWEifQ) | 
+
+*10.Rotate images (correctly)*
+
+![](https://www.pyimagesearch.com/wp-content/uploads/2016/12/opencv_rotated_header.gif)
+
+  [Tutorial](https://www.pyimagesearch.com/2017/01/02/rotate-images-correctly-with-opencv-and-python/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTU3MjI3NSIsInVybCI6Imh0dHA6Ly9weWltZy5jby8xNDVubz9fX3M9anpodjZwOWVocGR2bWhtemtnYWEifQ) | 
+
+*11.Capturing mouse click events*  
+
+![](https://www.pyimagesearch.com/wp-content/uploads/2015/01/mouse-event-crop-raptor.jpg)
+
+[Tutorial](https://www.pyimagesearch.com/2015/03/09/capturing-mouse-click-events-with-python-and-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTU3MjI0MSIsInVybCI6Imh0dHA6Ly9weWltZy5jby80OG9hdz9fX3M9anpodjZwOWVocGR2bWhtemtnYWEifQ) | 
+
+*12.Multi-scale Template Matching* 
+
+![](https://www.pyimagesearch.com/wp-content/uploads/2015/01/template_matching_cod_mw3-1024x912.jpg)
+
+ [Tutorial](https://www.pyimagesearch.com/2015/01/26/multi-scale-template-matching-using-python-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTU3MjIwNCIsInVybCI6Imh0dHA6Ly9weWltZy5jby94aDg2ND9fX3M9anpodjZwOWVocGR2bWhtemtnYWEifQ) | 
+
+*13.Image Difference*  
+
+![](https://www.pyimagesearch.com/wp-content/uploads/2017/05/image_difference_output_02.jpg)
+
+[Tutorial](https://www.pyimagesearch.com/2017/06/19/image-difference-with-opencv-and-python/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTY1MTc2MiIsInVybCI6Imh0dHA6Ly9weWltZy5jby91bHVxZj9fX3M9aWNkdHRoa294Y2R5a2J4azVweHQifQ) | 
+
+*14.Measuring size of objects*  
+
+![](https://www.pyimagesearch.com/wp-content/uploads/2016/03/size_of_objects_example_02.gif)
+
+[Tutorial](https://www.pyimagesearch.com/2016/03/28/measuring-size-of-objects-in-an-image-with-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTY1MTc1OCIsInVybCI6Imh0dHA6Ly9weWltZy5jby9wZTZpcT9fX3M9aWNkdHRoa294Y2R5a2J4azVweHQifQ) | 
+
+*15.Detecting cats* 
+
+![](https://www.pyimagesearch.com/wp-content/uploads/2016/05/cat_face_detector_result_04-768x491.jpg)
+
+ [Tutorial](https://www.pyimagesearch.com/2016/06/20/detecting-cats-in-images-with-opencv/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTY1MTc2NSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9pNTU5dD9fX3M9aWNkdHRoa294Y2R5a2J4azVweHQifQ) | 
 
 ## _**Ứng dụng Nâng cao**_
 
-*1.Face detection*  [Tutorial](https://www.pyimagesearch.com/2018/02/26/face-detection-with-opencv-and-deep-learning/)  |  [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM3NjAyODgxNyIsInVybCI6Imh0dHA6Ly9weWltZy5jby8xeXlldD9fX3M9dDhoanFvc2pnejdiN21ubnNueHoifQ)
+*1.Face detection* 
 
-*2.Face Alignment*  [Tutorial](https://www.pyimagesearch.com/2017/05/22/face-alignment-with-opencv-and-python/)  |  [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTY1MTc3MSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9lZnlxZT9fX3M9aWNkdHRoa294Y2R5a2J4azVweHQifQ)
+![](https://www.pyimagesearch.com/wp-content/uploads/2018/02/deep_learning_face_detection_opencv.gif)
 
-*3.Face recognition 1*  [Tutorial](https://www.pyimagesearch.com/2018/06/18/face-recognition-with-opencv-python-and-deep-learning/)  |  [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM4ODc5MzE2NCIsInVybCI6Imh0dHA6Ly9weWltZy5jby92Z2dqbz9fX3M9ajJhYm5peTdrdHN3NnN5Mm1ka3YifQ)
+ [Tutorial](https://www.pyimagesearch.com/2018/02/26/face-detection-with-opencv-and-deep-learning/)  |  [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM3NjAyODgxNyIsInVybCI6Imh0dHA6Ly9weWltZy5jby8xeXlldD9fX3M9dDhoanFvc2pnejdiN21ubnNueHoifQ)
 
-*4.Face recognition 2*  [Tutorial](https://www.pyimagesearch.com/2018/09/24/opencv-face-recognition/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM4ODc4ODU3MiIsInVybCI6Imh0dHA6Ly9weWltZy5jby9pOGx5dz9fX3M9ajJhYm5peTdrdHN3NnN5Mm1ka3YifQ)
+*2.Face Alignment*  
+
+![](https://www.pyimagesearch.com/wp-content/uploads/2017/05/face_alignment_animation.gif)
+
+[Tutorial](https://www.pyimagesearch.com/2017/05/22/face-alignment-with-opencv-and-python/)  |  [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTY1MTc3MSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9lZnlxZT9fX3M9aWNkdHRoa294Y2R5a2J4azVweHQifQ)
+
+*3.Face recognition 1* 
+
+![](https://s3-us-west-2.amazonaws.com/static.pyimagesearch.com/face-recognition-opencv/face_recognition_opencv_animation_01.gif)
+
+ [Tutorial](https://www.pyimagesearch.com/2018/06/18/face-recognition-with-opencv-python-and-deep-learning/)  |  [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM4ODc5MzE2NCIsInVybCI6Imh0dHA6Ly9weWltZy5jby92Z2dqbz9fX3M9ajJhYm5peTdrdHN3NnN5Mm1ka3YifQ)
+
+*4.Face recognition 2*  
+
+![](https://s3-us-west-2.amazonaws.com/static.pyimagesearch.com/opencv-face-recognition/opencv_face_reco_animation.gif)
+
+[Tutorial](https://www.pyimagesearch.com/2018/09/24/opencv-face-recognition/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM4ODc4ODU3MiIsInVybCI6Imh0dHA6Ly9weWltZy5jby9pOGx5dz9fX3M9ajJhYm5peTdrdHN3NnN5Mm1ka3YifQ)
