@@ -22,9 +22,9 @@
 
 *6.OpenCV shape detection*  [Tutorial](https://www.pyimagesearch.com/2016/02/08/opencv-shape-detection/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTQwNjYzMyIsInVybCI6Imh0dHA6Ly9weWltZy5jby9xOHZkeT9fX3M9c3kxc2ZjYm1xb3Jha2FzY2NwdHMifQ) | 
 
-*7.OpenCV panorama stitching*  [Tutorial](https://www.pyimagesearch.com/2016/01/11/opencv-panorama-stitching/) | [Source](hhttp://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTQ1MTE1OSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9ld2hwaz9fX3M9c3kxc2ZjYm1xb3Jha2FzY2NwdHMifQ) | 
+*7.OpenCV panorama stitching*  [Tutorial](https://www.pyimagesearch.com/2016/01/11/opencv-panorama-stitching/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTQ1MTE1OSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9ld2hwaz9fX3M9c3kxc2ZjYm1xb3Jha2FzY2NwdHMifQ) | 
 
-*8.Detecting machine-readable zones in passport *  [Tutorial](https://www.pyimagesearch.com/2016/01/11/opencv-panorama-stitching/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTQ1MTIxMyIsInVybCI6Imh0dHA6Ly9weWltZy5jby93bGEyaz9fX3M9c3kxc2ZjYm1xb3Jha2FzY2NwdHMifQ) | 
+*8.Detecting machine-readable zones in passport*  [Tutorial](https://www.pyimagesearch.com/2016/01/11/opencv-panorama-stitching/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTQ1MTIxMyIsInVybCI6Imh0dHA6Ly9weWltZy5jby93bGEyaz9fX3M9c3kxc2ZjYm1xb3Jha2FzY2NwdHMifQ) | 
 
 ## _**Ứng dụng Nâng cao**_
 
