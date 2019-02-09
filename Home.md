@@ -229,28 +229,3 @@
 
  [Tutorial](https://www.pyimagesearch.com/2014/01/27/hobbits-and-histograms-a-how-to-guide-to-building-your-first-image-search-engine-in-python/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTkxNzIyNiIsInVybCI6Imh0dHA6Ly9weWltZy5jby9uNG1pNT9fX3M9azlyYmVieHB0d3Nzb2Q2azY3bXYifQ) | 
 
-## _**Ứng dụng Nâng cao**_
-
-*1.Face detection* 
-
-![](https://www.pyimagesearch.com/wp-content/uploads/2018/02/deep_learning_face_detection_opencv.gif)
-
- [Tutorial](https://www.pyimagesearch.com/2018/02/26/face-detection-with-opencv-and-deep-learning/)  |  [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM3NjAyODgxNyIsInVybCI6Imh0dHA6Ly9weWltZy5jby8xeXlldD9fX3M9dDhoanFvc2pnejdiN21ubnNueHoifQ)
-
-*2.Face Alignment*  
-
-![](https://www.pyimagesearch.com/wp-content/uploads/2017/05/face_alignment_animation.gif)
-
-[Tutorial](https://www.pyimagesearch.com/2017/05/22/face-alignment-with-opencv-and-python/)  |  [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5MTY1MTc3MSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9lZnlxZT9fX3M9aWNkdHRoa294Y2R5a2J4azVweHQifQ)
-
-*3.Face recognition 1* 
-
-![](https://s3-us-west-2.amazonaws.com/static.pyimagesearch.com/face-recognition-opencv/face_recognition_opencv_animation_01.gif)
-
- [Tutorial](https://www.pyimagesearch.com/2018/06/18/face-recognition-with-opencv-python-and-deep-learning/)  |  [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM4ODc5MzE2NCIsInVybCI6Imh0dHA6Ly9weWltZy5jby92Z2dqbz9fX3M9ajJhYm5peTdrdHN3NnN5Mm1ka3YifQ)
-
-*4.Face recognition 2*  
-
-![](https://s3-us-west-2.amazonaws.com/static.pyimagesearch.com/opencv-face-recognition/opencv_face_reco_animation.gif)
-
-[Tutorial](https://www.pyimagesearch.com/2018/09/24/opencv-face-recognition/) | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM4ODc4ODU3MiIsInVybCI6Imh0dHA6Ly9weWltZy5jby9pOGx5dz9fX3M9ajJhYm5peTdrdHN3NnN5Mm1ka3YifQ)
