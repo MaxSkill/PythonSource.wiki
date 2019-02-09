@@ -112,25 +112,6 @@
 ![](https://www.pyimagesearch.com/wp-content/uploads/2016/01/videostream_pi_demo-1024x640.jpg)
 
  [Tutorial](https://www.pyimagesearch.com/2016/01/04/unifying-picamera-and-cv2-videocapture-into-a-single-class-with-opencv/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTc2NTc3NCIsInVybCI6Imh0dHA6Ly9weWltZy5jby9xc2s4bD9fX3M9ZmEzM3N6b2phNG94bnN6cThqd28ifQ) | 
-
-*20.Object tracking with dlib* 
-
-![](https://s3-us-west-2.amazonaws.com/static.pyimagesearch.com/object-tracking-dlib/object_tracking_dlib_example01.gif)
-
- [Tutorial](https://www.pyimagesearch.com/2018/10/22/object-tracking-with-dlib/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTc2NTk5NCIsInVybCI6Imh0dHA6Ly9weWltZy5jby9tZmhzdT9fX3M9YmZjcnNrM29hZGNkdGFjaG9vcmgifQ) | 
-
-*21.OpenCV Object Tracking* 
-
-![](https://s3-us-west-2.amazonaws.com/static.pyimagesearch.com/opencv-object-tracking/opencv_object_tracking.gif)
-
- [Tutorial](https://www.pyimagesearch.com/2018/07/30/opencv-object-tracking/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTc2NTk2NSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9nNmU4Yj9fX3M9YmZjcnNrM29hZGNkdGFjaG9vcmgifQ) | 
-
-*22.Simple object tracking with OpenCV* 
-
-![](https://s3-us-west-2.amazonaws.com/static.pyimagesearch.com/simple-object-tracking/simple_object_tracking_animation02.gif)
-
- [Tutorial](https://www.pyimagesearch.com/2018/07/23/simple-object-tracking-with-opencv/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTc2NTgxOSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9mdmk0cD9fX3M9YmZjcnNrM29hZGNkdGFjaG9vcmgifQ) | 
-
 *23.Multiple cameras with the Raspberry Pi* 
 
 ![](https://www.pyimagesearch.com/wp-content/uploads/2016/01/multiple_cameras_animated.gif)
