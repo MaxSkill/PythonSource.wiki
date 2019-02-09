@@ -148,6 +148,33 @@
 
  [Tutorial](https://www.pyimagesearch.com/2016/01/18/multiple-cameras-with-the-raspberry-pi-and-opencv/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTc2NTc1MyIsInVybCI6Imh0dHA6Ly9weWltZy5jby9sczQ4bj9fX3M9YmZjcnNrM29hZGNkdGFjaG9vcmgifQ) | 
 
+*24.Writing to video* 
+
+![](https://www.pyimagesearch.com/wp-content/uploads/2016/02/writing_to_video_example_02.jpg)
+
+ [Tutorial](https://www.pyimagesearch.com/2016/02/22/writing-to-video-with-opencv/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTgyMjk5MCIsInVybCI6Imh0dHA6Ly9weWltZy5jby9sdWRodj9fX3M9dWFoa2hlemdjZmFzaWJvdnJjOGQifQ) | 
+
+
+*25.Saving key event video clips* 
+
+![](https://www.pyimagesearch.com/wp-content/uploads/2016/02/key_event_demo.gif)
+
+ [Tutorial](https://www.pyimagesearch.com/2016/02/29/saving-key-event-video-clips-with-opencv/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTgyMjk5NCIsInVybCI6Imh0dHA6Ly9weWltZy5jby80YnZ0OT9fX3M9dWFoa2hlemdjZmFzaWJvdnJjOGQifQ) | 
+
+
+*26.Ball Tracking* 
+
+![](https://www.pyimagesearch.com/wp-content/uploads/2015/09/ball-tracking-animated-02.gif)
+
+ [Tutorial](https://www.pyimagesearch.com/2015/09/14/ball-tracking-with-opencv/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTgyMjk5NSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9vZHdzcT9fX3M9dWFoa2hlemdjZmFzaWJvdnJjOGQifQ) | 
+
+
+*27.Track Object Movement* 
+
+![](https://www.pyimagesearch.com/wp-content/uploads/2015/09/track_object_animated.gif)
+
+ [Tutorial](https://www.pyimagesearch.com/2015/09/21/opencv-track-object-movement/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTgyMjk4NyIsInVybCI6Imh0dHA6Ly9weWltZy5jby9tcGdxcj9fX3M9dWFoa2hlemdjZmFzaWJvdnJjOGQifQ) | 
+
 ## _**Ứng dụng Nâng cao**_
 
 *1.Face detection* 
