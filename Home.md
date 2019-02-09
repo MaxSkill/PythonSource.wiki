@@ -202,6 +202,33 @@
 
  [Tutorial](https://www.pyimagesearch.com/2017/07/24/bank-check-ocr-with-opencv-and-python-part-i/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTgzMDQ0NyIsInVybCI6Imh0dHA6Ly9weWltZy5jby9rbWxkMD9fX3M9eGtwZDF3d3hlc2ZmZW9mMnZrb2UifQ) | 
 
+*32.Bank check OCR-2* 
+
+![](https://www.pyimagesearch.com/wp-content/uploads/2017/07/bank_check_output.jpg)
+
+ [Tutorial](https://www.pyimagesearch.com/2017/07/31/bank-check-ocr-opencv-python-part-ii/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTkxNzA5NSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9obWQ2Nj9fX3M9azlyYmVieHB0d3Nzb2Q2azY3bXYifQ) | 
+
+
+*33.Recognizing digits* 
+
+![](https://www.pyimagesearch.com/wp-content/uploads/2017/02/digit_reco_complete.jpg)
+
+ [Tutorial](https://www.pyimagesearch.com/2017/02/13/recognizing-digits-with-opencv-and-python/)  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTkxNzExMyIsInVybCI6Imh0dHA6Ly9weWltZy5jby9ld3Y2Nj9fX3M9azlyYmVieHB0d3Nzb2Q2azY3bXYifQ) | 
+
+
+*34.building an image search engine* 
+
+![](https://www.pyimagesearch.com/wp-content/uploads/2014/11/flickr_example.jpg)
+
+ [Tutorial](https://www.pyimagesearch.com/2014/12/01/complete-guide-building-image-search-engine-python-opencv/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTkxNzI0MCIsInVybCI6Imh0dHA6Ly9weWltZy5jby9jeG01MD9fX3M9azlyYmVieHB0d3Nzb2Q2azY3bXYifQ) | 
+
+
+*35.building an image search engine v2* 
+
+![](https://www.pyimagesearch.com/wp-content/uploads/2017/07/micr_bounding_header.pnghttps://www.pyimagesearch.com/wp-content/uploads/2014/01/dataset.jpg)
+
+ [Tutorial](https://www.pyimagesearch.com/2014/01/27/hobbits-and-histograms-a-how-to-guide-to-building-your-first-image-search-engine-in-python/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTkxNzIyNiIsInVybCI6Imh0dHA6Ly9weWltZy5jby9uNG1pNT9fX3M9azlyYmVieHB0d3Nzb2Q2azY3bXYifQ) | 
+
 ## _**Ứng dụng Nâng cao**_
 
 *1.Face detection* 
