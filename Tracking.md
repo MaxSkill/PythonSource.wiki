@@ -27,3 +27,15 @@
 ![](https://s3-us-west-2.amazonaws.com/static.pyimagesearch.com/simple-object-tracking/simple_object_tracking_animation02.gif)
 
  [Tutorial](https://www.pyimagesearch.com/2018/07/23/simple-object-tracking-with-opencv/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTc2NTgxOSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9mdmk0cD9fX3M9YmZjcnNrM29hZGNkdGFjaG9vcmgifQ) | 
+
+*26.Ball Tracking* 
+
+![](https://www.pyimagesearch.com/wp-content/uploads/2015/09/ball-tracking-animated-02.gif)
+
+ [Tutorial](https://www.pyimagesearch.com/2015/09/14/ball-tracking-with-opencv/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTgyMjk5NSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9vZHdzcT9fX3M9dWFoa2hlemdjZmFzaWJvdnJjOGQifQ) | 
+
+*27.Track Object Movement* 
+
+![](https://www.pyimagesearch.com/wp-content/uploads/2015/09/track_object_animated.gif)
+
+ [Tutorial](https://www.pyimagesearch.com/2015/09/21/opencv-track-object-movement/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTgyMjk4NyIsInVybCI6Imh0dHA6Ly9weWltZy5jby9tcGdxcj9fX3M9dWFoa2hlemdjZmFzaWJvdnJjOGQifQ) | 
