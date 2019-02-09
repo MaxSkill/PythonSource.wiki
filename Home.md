@@ -112,6 +112,7 @@
 ![](https://www.pyimagesearch.com/wp-content/uploads/2016/01/videostream_pi_demo-1024x640.jpg)
 
  [Tutorial](https://www.pyimagesearch.com/2016/01/04/unifying-picamera-and-cv2-videocapture-into-a-single-class-with-opencv/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTc2NTc3NCIsInVybCI6Imh0dHA6Ly9weWltZy5jby9xc2s4bD9fX3M9ZmEzM3N6b2phNG94bnN6cThqd28ifQ) | 
+
 *23.Multiple cameras with the Raspberry Pi* 
 
 ![](https://www.pyimagesearch.com/wp-content/uploads/2016/01/multiple_cameras_animated.gif)
@@ -130,21 +131,6 @@
 ![](https://www.pyimagesearch.com/wp-content/uploads/2016/02/key_event_demo.gif)
 
  [Tutorial](https://www.pyimagesearch.com/2016/02/29/saving-key-event-video-clips-with-opencv/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTgyMjk5NCIsInVybCI6Imh0dHA6Ly9weWltZy5jby80YnZ0OT9fX3M9dWFoa2hlemdjZmFzaWJvdnJjOGQifQ) | 
-
-
-*26.Ball Tracking* 
-
-![](https://www.pyimagesearch.com/wp-content/uploads/2015/09/ball-tracking-animated-02.gif)
-
- [Tutorial](https://www.pyimagesearch.com/2015/09/14/ball-tracking-with-opencv/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTgyMjk5NSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9vZHdzcT9fX3M9dWFoa2hlemdjZmFzaWJvdnJjOGQifQ) | 
-
-
-*27.Track Object Movement* 
-
-![](https://www.pyimagesearch.com/wp-content/uploads/2015/09/track_object_animated.gif)
-
- [Tutorial](https://www.pyimagesearch.com/2015/09/21/opencv-track-object-movement/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTgyMjk4NyIsInVybCI6Imh0dHA6Ly9weWltZy5jby9tcGdxcj9fX3M9dWFoa2hlemdjZmFzaWJvdnJjOGQifQ) | 
-
 
 *34.building an image search engine* 
 
