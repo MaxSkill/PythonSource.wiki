@@ -9,3 +9,21 @@
 ![](https://s3-us-west-2.amazonaws.com/static.pyimagesearch.com/opencv-multi-object-tracking/opencv_multi_object_tracking_01.gif)
 
  [Tutorial](https://www.pyimagesearch.com/2018/08/06/tracking-multiple-objects-with-opencv/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTc2NTc0MyIsInVybCI6Imh0dHA6Ly9weWltZy5jby82N2Vodz9fX3M9ZmEzM3N6b2phNG94bnN6cThqd28ifQ) | 
+
+*20.Object tracking with dlib* 
+
+![](https://s3-us-west-2.amazonaws.com/static.pyimagesearch.com/object-tracking-dlib/object_tracking_dlib_example01.gif)
+
+ [Tutorial](https://www.pyimagesearch.com/2018/10/22/object-tracking-with-dlib/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTc2NTk5NCIsInVybCI6Imh0dHA6Ly9weWltZy5jby9tZmhzdT9fX3M9YmZjcnNrM29hZGNkdGFjaG9vcmgifQ) | 
+
+*21.OpenCV Object Tracking* 
+
+![](https://s3-us-west-2.amazonaws.com/static.pyimagesearch.com/opencv-object-tracking/opencv_object_tracking.gif)
+
+ [Tutorial](https://www.pyimagesearch.com/2018/07/30/opencv-object-tracking/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTc2NTk2NSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9nNmU4Yj9fX3M9YmZjcnNrM29hZGNkdGFjaG9vcmgifQ) | 
+
+*22.Simple object tracking with OpenCV* 
+
+![](https://s3-us-west-2.amazonaws.com/static.pyimagesearch.com/simple-object-tracking/simple_object_tracking_animation02.gif)
+
+ [Tutorial](https://www.pyimagesearch.com/2018/07/23/simple-object-tracking-with-opencv/) |  | [Source](http://t.dripemail2.com/c/eyJhY2NvdW50X2lkIjoiNDc2ODQyOSIsImRlbGl2ZXJ5X2lkIjoiNTM5OTc2NTgxOSIsInVybCI6Imh0dHA6Ly9weWltZy5jby9mdmk0cD9fX3M9YmZjcnNrM29hZGNkdGFjaG9vcmgifQ) | 
