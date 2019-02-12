@@ -1,6 +1,6 @@
 *1.Build a deep learning image dataset* 
 
-![](https://www.pyimagesearch.com/wp-content/uploads/2014/08/receipt-scanned.jpg)
+![](https://www.pyimagesearch.com/wp-content/uploads/2018/04/deep_learning_dataset_header.png)
 
  [Tutorial](https://www.pyimagesearch.com/2018/04/09/how-to-quickly-build-a-deep-learning-image-dataset/) |  | [Source]() | 
 
